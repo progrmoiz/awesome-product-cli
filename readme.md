@@ -131,6 +131,7 @@ The era of AI agents is here. Agents work best through structured, composable co
 
 - [Google Workspace CLI](https://github.com/googleworkspace/cli) - Interact with Google Workspace APIs including Drive, Calendar, Gmail, Sheets, and Docs from the terminal.
 - [Readwise CLI](https://github.com/readwiseio/readwise-cli) - Access saved highlights, articles, books, and notes from the terminal for humans and AI agents.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Other
 
